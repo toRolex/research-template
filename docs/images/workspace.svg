@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 485" role="img" aria-label="一份课题仓库，成员各自使用现有工具">
+<title>一份课题仓库，成员各自使用现有工具</title>
+<rect width="900" height="485" fill="#fff"/>
+<defs>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse">
+<path d="M1 1 7 4 1 7" stroke="#354d60" stroke-width="1.4" fill="none"/>
+</marker>
+</defs>
+<style>text{font-family:"Kaiti SC","KaiTi","Noto Sans CJK SC",sans-serif;font-size:20px;fill:#192f42;text-anchor:middle}.b{font-size:23px;font-weight:bold}.s{font-size:18px}.t{font-size:27px; font-weight:bold; text-anchor:start}path{stroke-linecap:round;stroke-linejoin:round}.arr{stroke:#354d60;fill:none;stroke-width:2.4;marker-end:url(#a)}</style>
+<text x="25" y="42" class="t">一份课题仓库，成员各自使用现有工具</text>
+<path d="M26 57 Q87 60 154 56" fill="none" stroke="#ffd469" stroke-width="7"/>
+<g transform="translate(32,95)">
+<path d="M1 1Q115 -3 230 0L229 90Q115 93 0 89Z" fill="#e9f3ff" stroke="#1b61a9" stroke-width="2.4"/>
+<path d="M2 23L3 17 18 2 23 7 8 22Z M15 5L20 10 M4 16L9 21" transform="translate(26,19)" stroke="#233f57" stroke-width="2" fill="none"/>
+<text class="b" x="130" y="39">主笔和同学</text>
+<text class="s" x="115" y="69">独立工作区与分支</text>
+</g>
+<g transform="translate(335,95)">
+<path d="M1 1Q115 -3 230 0L229 90Q115 93 0 89Z" fill="#e4f7ee" stroke="#087956" stroke-width="2.4"/>
+<path d="M2 6Q2 3 6 3H20V21H5Q1 21 2 17Z M2 18Q2 15 5 15H20 M7 8H15" transform="translate(38,19)" stroke="#233f57" stroke-width="2" fill="none"/>
+<text class="b" x="130" y="39">课题仓库</text>
+<text class="s" x="115" y="69">问题、代码、证据、论文</text>
+</g>
+<g transform="translate(638,95)">
+<path d="M1 1Q115 -3 230 0L229 90Q115 93 0 89Z" fill="#e9f3ff" stroke="#1b61a9" stroke-width="2.4"/>
+<path d="M18 10A8 8 0 1 1 2 10A8 8 0 1 1 18 10 M16 16L23 23 M6 10L9 13 14 7" transform="translate(48,19)" stroke="#233f57" stroke-width="2" fill="none"/>
+<text class="b" x="130" y="39">复核人</text>
+<text class="s" x="115" y="69">从原件重放关键结果</text>
+</g>
+<path class="arr" d="M272 139 L324 139" marker-start="url(#a)"/>
+<path class="arr" d="M575 139 L628 139" marker-start="url(#a)"/>
+<path class="arr" d="M147 198 Q149 248 147 302" marker-start="url(#a)"/>
+<path class="arr" d="M450 198 L450 302" marker-start="url(#a)"/>
+<path class="arr" d="M753 198 L753 302" marker-start="url(#a)"/>
+<text x="195" y="253" class="s">按需读</text>
+<text x="534" y="253" class="s">推送触发检查</text>
+<text x="807" y="253" class="s">取原件</text>
+<g transform="translate(32,315)">
+<path d="M1 1Q115 -3 230 0L229 97Q115 100 0 96Z" fill="#fff4d7" stroke="#956012" stroke-width="2.4"/>
+<path d="M2 6H10L12 9H22L21 21H2Z M2 11H21" transform="translate(16,23)" stroke="#233f57" stroke-width="2" fill="none"/>
+<text class="b" x="130" y="42.5">个人技能目录</text>
+<text class="s" x="115" y="72.5">pstack · No More Math</text>
+</g>
+<g transform="translate(335,315)">
+<path d="M1 1Q115 -3 230 0L229 97Q115 100 0 96Z" fill="#e4f7ee" stroke="#087956" stroke-width="2.4"/>
+<path d="M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12 M7 12L11 16 18 8" transform="translate(69,23)" stroke="#233f57" stroke-width="2" fill="none"/>
+<text class="b" x="130" y="42.5">CI</text>
+<text class="s" x="115" y="72.5">核对数据、稿件与路由</text>
+</g>
+<g transform="translate(638,315)">
+<path d="M1 1Q115 -3 230 0L229 97Q115 100 0 96Z" fill="#fff4d7" stroke="#956012" stroke-width="2.4"/>
+<path d="M2 3H22V10H2Z M2 14H22V21H2Z M6 6H7 M6 17H7" transform="translate(49,23)" stroke="#233f57" stroke-width="2" fill="none"/>
+<text class="b" x="130" y="42.5">实验室</text>
+<text class="s" x="115" y="72.5">队列、数据和权重</text>
+</g>
+<text x="450" y="460" class="s">绿色随课题维护　　黄色由仓库外部提供</text>
+</svg>

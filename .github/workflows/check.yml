@@ -20,6 +20,8 @@ jobs:
         with:
           version: "0.13.5"
           enable-cache: false
+      - name: Check explicit skills and research routing
+        run: uv run --no-project --with pyyaml==6.0.4 python tests/check_routes.py
       - name: Recompute the evidence and compare with the manuscript
         run: make verify
       - name: Install LaTeX on the hosted runner

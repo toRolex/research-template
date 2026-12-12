@@ -1,24 +1,24 @@
 # 科研使用指南
 
-如果你已经有一个想法，从这句话开始。把研究问题、现有材料和判断标准换成自己的。
+找与你当前问题最接近的一行。十二章可以独立进入。每章给出资源、请求、验收与手册。遇到疑问，先问帮助。
 
 ```text
-$research-mode 同等推理预算下，多 Agent 的收益会不会只来自独立采样？先查仓库里已有的结果。若无法排除这个解释，交一页提案，写出能区分两种解释的最小对照。不要新增调用。
+$research-help 我的课题只有一份数学推导和一批未复核数据，接下来能做什么？
 ```
 
-想先弄清做法就问 [研究帮助](../../.agents/skills/research-help/SKILL.md)。它会查下面的对应页，给你一个可发送的请求和出处，等你决定是否执行。
-
-| 现在想做什么 | 按需阅读 |
+| 场景 | 例子 |
 | --- | --- |
-| 第一次使用、找不到入口、接手课题、分章协作 | [01 准备和交接](01-setup.md) |
-| 从想法开始、文献查重、推导、反例、设计算法 | [02 问题与理论](02-question.md) |
-| 代码、基线、深度学习、服务器、结果分析与迭代 | [03 实现与实验](03-experiments.md) |
-| 建检查、复算、失败排查、更新失效证据 | [04 复核与纠错](04-verification.md) |
-| 论文、补充材料、模拟审稿、投稿前检查 | [05 写作与审阅](05-writing.md) |
-| 论断边界、预算冲突、证据标准、增加规则 | [研究原则](principles.md) |
+| [01 安装与配置](01-setup.md) | 新同学第一次打开仓库，想知道能做什么 |
+| [02 开始一个新课题](02-project.md) | 导师给出研究方向，同学要把公开样稿换成私有课题 |
+| [03 邀请其他研究者协作](03-collaboration.md) | 两人同时改引言与方法，第三位同学从原始数据独立复核 |
+| [04 从研究想法开始](04-idea.md) | 指标更高是否意味着原来能完成的任务都能完成 |
+| [05 文献调研与创新性检查](05-literature.md) | 等预算的多 Agent 研究中，独立采样对照是否早有人做过 |
+| [06 理论分析与研究方案](06-theory.md) | 算法在相等键上是否保持原顺序 |
+| [07 建立课题专属验证能力](07-verification.md) | 接手论文表格时，先试一条正确和一条错误的结论 |
+| [08 方法实现与基线复现](08-implementation.md) | 评估改过的注意力实现是否既正确又更快 |
+| [09 在实验室服务器运行实验](09-servers.md) | 实验室内两台服务器共享队列，昨晚提交后客户端断线 |
+| [10 分析结果与方法迭代](10-analysis.md) | 通信和重试算入后，协作是否仍有优势 |
+| [11 生成论文与补充材料](11-writing.md) | 把组会结论整理成可交给新同学的稿件 |
+| [12 独立审稿与投稿准备](12-review.md) | 目标会议临近，需要区分科学缺陷、格式问题与待作者确认事项 |
 
-这些页面也是 [研究模式](../../.agents/skills/research-mode/SKILL.md) 的工作手册。只读与你当前决定相关的部分。反例足以否定命题时就可以停，接手旧稿也可以直接复核。
-
-## 设计出处
-
-入口和按需阅读参考 Lauren Tan 的 [pstack 指南](https://github.com/cursor/plugins/tree/main/pstack/docs/guide) 与 [poteto-help](https://github.com/cursor/plugins/blob/main/pstack/skills/poteto-help/SKILL.md)。把可判定的问题放进验证，依据她的 [11 月工程实践](https://x.com/poteto/status/2118613050462728659)、[AIE 演讲](https://www.youtube.com/watch?v=O_zcc6Xl12g)、[12 月精简规则](https://x.com/poteto/status/2128595523787431957)和[验证清单](https://x.com/poteto/status/2130046873268334977)。只给出目标和验收条件、按需选择研究路径，参考 [Anthropic 对 Agent 工作环境的分析](https://claude.dev/blog/unhobbling-agent-harnesses/)。
+[三个日常入口](../../README.md) · [两张架构图](../architecture.md) · [pstack 全量审计](../pstack-audit.md)

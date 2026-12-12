@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530" role="img" aria-label="一次验证任务如何找到对应能力">
+<title>一次验证任务如何找到对应能力</title>
+<rect width="900" height="530" fill="#fff"/>
+<defs>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse">
+<path d="M1 1 7 4 1 7" stroke="#354d60" stroke-width="1.4" fill="none"/>
+</marker>
+</defs>
+<style>text{font-family:"Kaiti SC","KaiTi","Noto Sans CJK SC",sans-serif;font-size:20px;fill:#192f42;text-anchor:middle}.b{font-size:23px;font-weight:bold}.s{font-size:18px}.t{font-size:27px; font-weight:bold; text-anchor:start}path{stroke-linecap:round;stroke-linejoin:round}.arr{stroke:#354d60;fill:none;stroke-width:2.4;marker-end:url(#a)}</style>
+<text x="25" y="42" class="t">一次验证任务如何找到对应能力</text>
+<path d="M26 57 Q87 60 154 56" fill="none" stroke="#ffd469" stroke-width="7"/>
+<g transform="translate(28,91)">
+<path d="M1 1Q115 -3 230 0L229 85Q115 88 0 84Z" fill="#e9f3ff" stroke="#1b61a9" stroke-width="2.4"/>
+<text class="b" x="115" y="36.5">setup-research</text>
+<text class="s" x="115" y="66.5">查环境与依赖</text>
+</g>
+<g transform="translate(335,91)">
+<path d="M1 1Q115 -3 230 0L229 85Q115 88 0 84Z" fill="#e4f7ee" stroke="#087956" stroke-width="2.4"/>
+<text class="b" x="115" y="36.5">research-mode</text>
+<text class="s" x="115" y="66.5">按目标选一份手册</text>
+</g>
+<g transform="translate(640,91)">
+<path d="M1 1Q115 -3 230 0L229 85Q115 88 0 84Z" fill="#e9f3ff" stroke="#1b61a9" stroke-width="2.4"/>
+<text class="b" x="115" y="36.5">research-help</text>
+<text class="s" x="115" y="66.5">只读指南与源码</text>
+</g>
+<path class="arr" d="M449 185 L450 227" />
+<g transform="translate(300,238)">
+<path d="M1 1Q150 -3 300 0L299 81Q150 84 0 80Z" fill="#e4f7ee" stroke="#087956" stroke-width="2.4"/>
+<text class="b" x="150" y="34.5">Playbook · 验证</text>
+<text class="s" x="150" y="64.5">这次要核对什么？</text>
+</g>
+<path class="arr" d="M293 279 L149 279 L149 365" />
+<path class="arr" d="M450 329 L450 365" />
+<path class="arr" d="M609 279 L754 279 L754 365" />
+<g transform="translate(28,376)">
+<path d="M1 1Q120.5 -3 241 0L240 85Q120.5 88 0 84Z" fill="#fff4d7" stroke="#956012" stroke-width="2.4"/>
+<text class="b" x="120.5" y="36.5">程序行为与不变量</text>
+<text class="s" x="120.5" y="66.5">读取外部 pstack</text>
+</g>
+<g transform="translate(307,376)">
+<path d="M1 1Q143 -3 286 0L285 85Q143 88 0 84Z" fill="#e4f7ee" stroke="#087956" stroke-width="2.4"/>
+<text class="b" x="143" y="36.5">论文数据与结论</text>
+<text class="s" x="143" y="66.5">本地创建、维护或追踪影响</text>
+</g>
+<g transform="translate(633,376)">
+<path d="M1 1Q120.5 -3 241 0L240 85Q120.5 88 0 84Z" fill="#fff4d7" stroke="#956012" stroke-width="2.4"/>
+<text class="b" x="120.5" y="36.5">数学证书与证明</text>
+<text class="s" x="120.5" y="66.5">读取外部 No More Math</text>
+</g>
+<text x="450" y="505" class="s">触发独立审查、外发或预算判断时，再打开对应原则。</text>
+</svg>
