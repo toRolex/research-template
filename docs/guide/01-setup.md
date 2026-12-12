@@ -20,7 +20,7 @@ $setup-research 我们要研究排序算法在大量重复键下是否稳定。�
 
 ## 复核第一份样稿
 
-在可信的新副本根目录运行 `make check`。需要 Make、shasum、uv、Python 3.9+ 和带 latexmk、BibTeX、geometry 的 TeX Live。预期得到一页英文稿 `build/main.pdf`。核对表 1 的任务 C。没有 TeX 时可先运行 `make verify`，也可从 [GitHub Actions](../../.github/workflows/check.yml) 对应提交下载 PDF。
+在可信的新副本根目录运行 `make check`。需要 Make、shasum、uv、Python 3.9+ 和带 latexmk、BibTeX、geometry 的 TeX Live。预期得到一页英文稿 `build/main.pdf`。核对表 1 的任务 C。若找不到 latexmk，先查课题指定的 TeX 环境。没有 TeX 时可先运行 `make verify`，也可从 [GitHub Actions](../../.github/workflows/check.yml) 对应提交下载 PDF。
 
 [原版 pstack](https://github.com/cursor/plugins/tree/main/pstack) 和 [No More Math](https://github.com/toRolex/no-more-math) 由使用者按需配置。它们没有随课题复制。只想使用已有工具时无需安装它们。运行特殊证明、训练或私有数据任务仍需相应环境与权限。
 
