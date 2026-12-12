@@ -1,9 +1,18 @@
-\section{Results}
 \begin{table}[ht]
   \centering
-  \input{../experiments/example/paired}
-  \caption{Synthetic observations. Evidence record: EX-01.}
-  \label{tab:paired}
+  \begin{tabular}{lcc}
+    \hline
+    Task & Solo & Team \\
+    \hline
+    A & pass & pass \\
+    B & fail & pass \\
+    C & pass & fail \\
+    D & fail & pass \\
+    \hline
+  \end{tabular}
+  \caption{Synthetic paired observations (EX-01).}
+  \label{tab:EX-01}
 \end{table}
 
-Team solves more tasks overall, yet only Solo solves task C.
+Solo solves 2/4 tasks and Team solves 3/4 tasks.
+For example, only Solo solves task C.
