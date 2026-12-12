@@ -23,7 +23,7 @@ $setup-research 只读盘点当前课题，告诉我 pstack 和数学工具哪�
 
 Cursor 的部分工程手册还会引用 `cursor-team-kit` 的 `deslop`、`control-cli` 或 `control-ui`。仅在对应工作需要时检查该插件。缺少工具时报告未完成的检查。
 
-确认来源、客户端和范围后再执行安装命令。要精简时，问题澄清先查 `sharpen` 与 `reframe`，代码查 `poteto-mode` 及其引用，测速查 `benchmark-checklist`，验证查创建和维护配对，写作查 `technical-writing` 与 `unslop`。只装一个入口未必包含它调用的其他技能。参考[逐项依赖判断](../pstack-audit.md)。
+确认来源、客户端和范围后再执行安装命令。只装一个入口未必包含它调用的其他技能。参考[逐项依赖判断](../pstack-audit.md)。
 
 新会话中让 Setup 报出每项依赖实际读取的文件。不要将自动发现列表里缺席等同于未安装。只有目录、没有可读正文时也不能报告已用。模板不会自动安装、改个人模型配置或要求所有成员使用同一个模型。
 

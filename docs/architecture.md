@@ -41,9 +41,7 @@
 
 ### 上下文与兼容性
 
-- 上游默认插件的 60 个技能中，除 setup-pstack 外均标记 `disable-model-invocation: true`。本模板的三个入口和九个下游能力都采用显式策略。主入口按路径读取需要的文件，避免依赖模型自动调用。文件可以被列出，实际界面不保证只显示三个名称。
-- 对支持该字段的客户端使用 [disable-model-invocation](https://code.claude.com/docs/en/skills#control-who-invokes-a-skill)。Codex 另外读取各技能的 `agents/openai.yaml` 中的 [allow_implicit_invocation](https://developers.openai.com/codex/skills/) 设置。宿主可能限制发现路径或忽略元数据。只有原件可读且工具可用时才能报告使用成功。
-- 手册和原则使用普通 Markdown，未注册额外命令。只有仓库链接校验、样例复算和编译进入 CI。自动化不会发起科研任务或调用收费模型。
+客户端可能列出内部技能，也可能忽略某些元数据。参阅 [Claude Code 调用策略](https://code.claude.com/docs/en/skills#control-who-invokes-a-skill)和 [Codex 技能配置](https://developers.openai.com/codex/skills/)。能列出、能读取、实际执行是三个不同的判断。
 
 ### 来源和取舍
 
@@ -58,7 +56,7 @@
 
 ### 如何验收一次改动
 
-在干净副本运行 `uv run --no-project --with pyyaml==6.0.4 python tests/check_routes.py` 和 `make check`。前者核对路径与显式策略，后者复算示例并生成 PDF。它们不能证明模型真的选对路径。
+[CI](../.github/workflows/check.yml) 无法判断模型是否选对路径。
 
 可用 Codex 的 `skills/list` 检查根目录和 `paper/` 的技能发现情况。另在隔离副本增加一个允许隐式调用的对照技能，用 `codex debug prompt-input 'hello'` 检查默认上下文。对照应当出现，本仓 12 个名称应当缺席。这个检查只覆盖该版本的默认输入。显式调用请在客户端选择技能，核对实际读取的路径。
 

@@ -26,6 +26,9 @@ def check(condition, path, message):
 def links(path):
     # Our guide and skill files use inline links, with sample prompts in fenced blocks.
     body = re.sub(r"^```.*?^```", "", path.read_text(), flags=re.M | re.S)
+    if path.is_relative_to(SKILLS):
+        for ref in re.findall(r"`([a-z][a-z0-9_-]*/(?:SKILL|playbooks/[a-z0-9_-]+)\.md)`", body):
+            check(ref in upstream, path, f"unknown pstack path {ref}, see docs/pstack-audit.md")
     for url in re.findall(r"\]\(([^)]+)\)", body):
         local = url.split("#")[0]
         if not local or "://" in local:
@@ -35,6 +38,9 @@ def links(path):
         yield target
 
 
+# The pinned upstream paths in the audit double as an offline index.
+audit = (ROOT / "docs/pstack-audit.md").read_text()
+upstream = set(re.findall(r"/pstack/skills/([^)]+)\)\s*\|\s*(?:直接|条件)\s*\|", audit))
 folders = {SKILLS / name for name in owned}
 graph = {p: set(links(p)) for base in folders | {GUIDE} for p in base.rglob("*.md")}
 skills = {folder / "SKILL.md" for folder in folders}

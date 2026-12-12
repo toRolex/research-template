@@ -26,6 +26,8 @@ if __name__ == "__main__":
     tasks = load(Path(__file__).with_suffix(".csv"))
     solo = {task for task, (s, _) in tasks.items() if s}
     team = {task for task, (_, t) in tasks.items() if t}
+    if len(team) <= len(solo) or not solo - team:
+        raise SystemExit("EX-01 requires a higher Team total and a task solved only by Solo")
     print(r"""\begin{table}[ht]
   \centering
   \begin{tabular}{lcc}
@@ -42,7 +44,4 @@ if __name__ == "__main__":
 \end{table}
 """)
     print(f"Solo solves {len(solo)}/{len(tasks)} tasks and Team solves {len(team)}/{len(tasks)} tasks.")
-    if solo - team:
-        print(f"For example, only Solo solves task {min(solo - team)}.")
-    else:
-        print("Team solves every task solved by Solo.")
+    print(f"For example, only Solo solves task {min(solo - team)}.")
