@@ -1,0 +1,14 @@
+# Private inputs, credentials and local runs
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/local-data/
+/runs/
+/build/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.synctex.gz
