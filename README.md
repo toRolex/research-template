@@ -1,15 +1,19 @@
-# 科研写作模板
+# 科研协作模板
 
-用 **Use this template** 创建私有仓库。把下面的问题换成课题想法，补充可用材料、权限和预算。多人按 Issue 认领[章节](paper/sections/)，在 PR 交接证据和待决问题。
+用 **Use this template** 创建私有课题仓库，在仓库根目录开启 Agent 会话。[使用指南](docs/guide/README.md) 和三个入口随仓库提供。
 
-> 一个方法通过的任务更多，就一定覆盖另一个方法通过的所有任务吗？请用已有材料写成论文初稿，标出反例和局限。
+## 当前课题
 
-交付 [LaTeX 稿](paper/main.tex)、PDF 和关键主张的依据。证据不足时写提案，标明待验证内容。新实验、付费调用和发布需另行授权。
+**示例问题**　一个方法通过的任务更多，就一定覆盖另一个方法通过的所有任务吗？
 
-## 复核样稿
+**材料与限制**　仅用 [EX-01 合成观测](evidence/EX-01.csv)，不调用模型做新实验。换题时把这里改为本课题的材料位置、权限与预算。
 
-`make check` 核对[合成观测](evidence/EX-01.csv)的指纹，用[复算脚本](evidence/EX-01.py)重建表格和结论，逐行比对[结果段](paper/sections/results.tex)，再编译并检查引用。差异见构建日志，复核人判断数据来源和推论是否可信。
+## 第一次尝试
 
-本地需 Make、shasum、uv、Python 3.9+ 和含 latexmk、BibTeX、geometry 的 TeX Live。打开 `build/main.pdf`，或从 GitHub Actions 下载 `manuscript`。
+```text
+$setup-research 检查这份仓库在本机能否复核和编译。
+$research-help 我能改论文的哪部分？怎样和同学一起复核表 1？
+$research-mode 用已有证据回答当前课题，核对反例，交付一页带出处的论文初稿和 PDF。
+```
 
-换题时一起替换样稿、`evidence/` 和 [Makefile](Makefile) 的 `verify` 目标。纯提案可先用 `make paper`。受限数据只留授权引用。
+每行是一条独立请求。看[第一次使用](docs/guide/01-setup.md)了解客户端、协作与换题。也可直接运行 `make check`，打开 `build/main.pdf` 或下载 CI 产物 `manuscript`。
